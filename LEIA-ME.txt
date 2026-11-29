@@ -1,0 +1,2 @@
+Avança Laís — edição para GitHub Pages
+Extraia o ZIP e envie index.html e todos os arquivos imagens-*.js para a raiz do repositório. Não envie o ZIP. Ative Settings > Pages > Deploy from a branch > main / (root). Preserve os arquivos existentes do repositório. Todos os arquivos necessários devem ficar juntos. O histórico local continua usando a mesma chave do aplicativo anterior. Imagens incorporadas sem recompressão. Confira permissões de reprodução antes da publicação pública.
